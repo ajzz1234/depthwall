@@ -25,10 +25,6 @@ Needs JDK 17 and the Android SDK (platform 35).
     echo "sdk.dir=/path/to/Android/Sdk" > local.properties
     ./gradlew assembleDebug
 
-### Option C: GitHub (no SDK on your computer)
-Push this folder to a GitHub repo. Actions > Build APK > Run workflow.
-Download `DepthWall-apk` from the finished run.
-
 ## Install
 
     adb install -r app-debug.apk
