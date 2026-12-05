@@ -1,0 +1,11 @@
+# Build outputs & local state
+build/
+.gradle/
+.kotlin/
+.idea/
+*.iml
+local.properties
+captures/
+*.apk
+*.aab
+.github/

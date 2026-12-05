@@ -1,0 +1,4 @@
+EdgeTAM (Meta) is licensed under Apache-2.0. Model files are downloaded at run time from
+huggingface.co/jax-image-tools/edgetam-video-onnx.
+app/src/main/assets/edgetam_constants.json and the way the EdgeTAM graphs are chained come from
+github.com/jutsuhq/edgetam-onnx, MIT License, Copyright (c) 2026 edgetam-onnx contributors.

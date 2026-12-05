@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">DepthWall</string>
+    <string name="wallpaper_desc">3D depth video wallpaper with a steady clock between the background and the subject.</string>
+</resources>
